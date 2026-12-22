@@ -9,11 +9,14 @@ Prerelease versions: none
 
 **Current stable version:**
 
-* **1.12.8.1686 on Dec 3, 2026**
-  * **Update to Clojure 1.12.8**
+* **1.12.8.1691 on Dec 22, 2026**
+  * **Update to latest deps**
+  * **Fixes Maven DefaultModelValidator concurrency issue**
 
 Older versions (previous stable builds in bold):
 
+* **1.12.8.1686 on Dec 3, 2026**
+  * **Update to Clojure 1.12.8**
 * **1.12.7.1681 on Nov 18, 2026**
   * **Update to Clojure 1.12.7**
 * **1.12.6.1673 on Sep 2, 2026**
