@@ -9,6 +9,7 @@ Prerelease versions:
 
 * next
   * TDEPS-280 In installers, rely only on exit status of sha256sum
+  * Update to latest deps
 
 **Current stable version:**
 
