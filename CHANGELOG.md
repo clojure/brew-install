@@ -5,20 +5,19 @@ Changelog
 
 clj has both stable and prerelease versions. Current and former stable build are listed in **bold** and are (or were) available from the default [brew formula](https://github.com/clojure/brew-install/). Other versions can be obtained using versioned formulas only.
 
-Prerelease versions:
-
-* next
-  * TDEPS-280 In installers, rely only on exit status of sha256sum
-  * Update to latest deps
+Prerelease versions: none
 
 **Current stable version:**
+
+* **1.12.8.1698 on Dec 30, 2026**
+  * **TDEPS-280 In installers, rely only on exit status of sha256sum**
+  * **Update to latest deps**
+
+Older versions (previous stable builds in bold):
 
 * **1.12.8.1691 on Dec 22, 2026**
   * **Update to latest deps**
   * **Fixes Maven DefaultModelValidator concurrency issue**
-
-Older versions (previous stable builds in bold):
-
 * **1.12.8.1686 on Dec 3, 2026**
   * **Update to Clojure 1.12.8**
 * **1.12.7.1681 on Nov 18, 2026**
